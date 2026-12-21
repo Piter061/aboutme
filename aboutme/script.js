@@ -1,6 +1,6 @@
 document.getElementById("rok").textContent = new Date().getFullYear();
 
-// Automatycznie liczy staż, np. "(2 l. 6 mies.)"
+// autoamtyczne liczenie starzu
 document.querySelectorAll("[data-od]").forEach((el) => {
   const od = new Date(el.dataset.od);
   const dzis = new Date();
