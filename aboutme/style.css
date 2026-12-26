@@ -300,7 +300,6 @@ h2.sekcja {
   margin: 3rem 0 1rem;
 }
 
-/* terminal: zawijanie zamiast ucinania tekstu */
 pre {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -332,9 +331,7 @@ pre {
 }
 
 
-/* To piękne cudo poniżej napisał Claude, nie ja. 
-Pozdrawiam kogokolwiek kto czyta repozytorium 
-*/
+/* Fragment Poniżej (animacja wypinanego kabla w CSS nie została napisana z urzyciem LLM) */
 .e404 h1 span { color: var(--czerwony); }
 .e404 .term { margin-bottom: 2rem; }
 .link {
