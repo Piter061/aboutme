@@ -330,3 +330,73 @@ pre {
     font-size: clamp(0.62rem, 3vw, 0.8rem);
   }
 }
+
+
+/* To piękne cudo poniżej napisał Claude, nie ja. 
+Pozdrawiam kogokolwiek kto czyta repozytorium 
+*/
+.e404 h1 span { color: var(--czerwony); }
+.e404 .term { margin-bottom: 2rem; }
+.link {
+  display: flex;
+  align-items: center;
+  margin: 2rem 0;
+  padding: 1.5rem 1rem;
+  background: var(--panel);
+  border-block: 14px solid var(--metal);
+  border-radius: 4px;
+}
+.gniazdo {
+  position: relative;
+  z-index: 1; 
+  flex: none;
+  width: 64px;
+  height: 52px;
+  background: #0b1019;
+  border: 3px solid var(--metal);
+}
+.kabel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  margin-left: 5rem; 
+  transition: margin-left 0.5s ease-in;
+}
+.kabel::after {
+  content: "";
+  flex: 1;
+  height: 12px;
+  background: var(--zolty);
+}
+.wtyk {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 36px;
+  border: 0;
+  border-radius: 3px 6px 6px 3px;
+  background: var(--zolty);
+  cursor: pointer;
+}
+.wtyk::before { 
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 6px;
+  width: 22px;
+  height: 24px;
+  background: repeating-linear-gradient(#a9b7cc 0 3px, #0b1019 3px 6px);
+}
+.link .led {
+  flex: none;
+  margin: 0 0 0 1rem;
+  background: var(--czerwony);
+  box-shadow: 0 0 12px var(--czerwony);
+}
+.online .kabel { margin-left: -3px; }
+.wtyk::before { transition: width 0.15s 0.4s; }
+.online .wtyk::before { width: 3px; }
+.online .led {
+  background: var(--zielony);
+  box-shadow: 0 0 12px var(--zielony);
+}

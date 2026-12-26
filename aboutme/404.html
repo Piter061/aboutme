@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 · brak połączenia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">~/gawrysiukpiotr/404/</a>
+    </header>
+    <main class="e404">
+      <h1><span>404:</span> ktoś wypiął kabel.</h1>
+      <p>Tej strony nie ma pod tym adresem. Kliknij żółtą wtyczkę, żeby przywrócić połączenie i wrócić na stronę główną.</p>
+
+      <div class="link" id="link">
+        <div class="gniazdo" aria-hidden="true"></div>
+        <div class="kabel">
+          <button class="wtyk" id="wtyk" type="button" aria-label="Podłącz kabel i wróć na stronę główną"></button>
+        </div>
+        <div class="led" aria-hidden="true"></div>
+      </div>
+
+      <div class="term">
+        <div class="pasek">piotrgawrysiuk@dev</div>
+        <pre aria-live="polite"><b>$</b> curl -I <span id="adres"></span>
+HTTP/2 404
+<span id="status">link: DOWN</span><span class="kursor"></span></pre>
+      </div>
+
+      <!-- <a class="btn alt" href="/">Wróć na stronę główną</a> -->
+    </main>
+    <footer>Wrocław, <span id="rok"></span></footer>
+    <script src="script.js"></script>
+    <script>
+      document.getElementById("adres").textContent = location.pathname;
+      document.getElementById("wtyk").addEventListener("click", (e) => {
+        e.currentTarget.disabled = true;
+        document.getElementById("link").classList.add("online");
+        document.getElementById("status").textContent = "link: UP, przekierowuję...";
+        setTimeout(() => location.assign("index.html"), 2500);
+      });
+    </script>
+  </body>
+</html>
